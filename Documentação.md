@@ -5,7 +5,7 @@ Para a criação do diagrama de classes e artefato de arquitetura, foi utilizado
 ## Diagrama de Classes 
 ![show do milhao obi-Page-1 drawio (6)](https://github.com/user-attachments/assets/46e56bca-a253-4309-9a00-009e2cd46051)
 
-### Descrição das Classes:
+### Descrição das Classes
 
 **Cadastro (interface)**
 
